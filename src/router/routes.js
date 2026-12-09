@@ -12,7 +12,6 @@ const routes = [
     ],
   },
 
-  // Всегда оставляйте этот маршрут последним
   {
     path: '/:catchAll(.*)*',
     component: () => import('@/pages/ErrorNotFound.vue'),
