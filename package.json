@@ -2,17 +2,6 @@
   "name": "quasar-session-4",
   "version": "0.0.1",
   "private": true,
-  "description": "Учебное приложение Student Management (занятие 4, Quasar)",
-  "keywords": [
-    "quasar",
-    "quasar-app",
-    "quasar-app-vite",
-    "quasar-cli",
-    "vite",
-    "vue",
-    "vuejs"
-  ],
-  "author": "Vladimir Chernyavskii",
   "type": "module",
   "scripts": {
     "dev": "quasar dev",
